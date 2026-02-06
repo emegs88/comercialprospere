@@ -1,0 +1,60 @@
+═══════════════════════════════════════════════════════════════
+  🚀 CONFIGURAR SUPABASE - PROSPERE OS
+═══════════════════════════════════════════════════════════════
+
+📋 PASSO A PASSO RÁPIDO (5 minutos)
+───────────────────────────────────────────────────────────────
+
+1️⃣  CRIAR PROJETO NO SUPABASE
+   → Acesse: https://supabase.com
+   → Clique em "Start your project" ou "Sign Up"
+   → Crie um novo projeto
+   → Anote a senha do banco de dados!
+
+2️⃣  EXECUTAR SQL
+   → No Supabase: SQL Editor → New query
+   → Abra o arquivo: lib/supabase/schema.sql
+   → Copie TODO o conteúdo
+   → Cole no SQL Editor
+   → Clique em "Run" (ou Ctrl+Enter)
+
+3️⃣  COPIAR CHAVES
+   → Settings (⚙️) → API
+   → Copie:
+     • Project URL
+     • anon public key
+     • service_role key
+
+4️⃣  CRIAR .env.local
+   → Na raiz do projeto, crie: .env.local
+   → Cole este conteúdo (substitua pelos seus valores):
+
+   NEXT_PUBLIC_SUPABASE_URL=https://SEU-PROJETO.supabase.co
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=sua-chave-anon
+   SUPABASE_SERVICE_ROLE_KEY=sua-chave-service-role
+   OPENAI_API_KEY=sk-sua-chave-openai
+   NEXT_PUBLIC_APP_URL=http://localhost:3000
+
+5️⃣  CRIAR USUÁRIO
+   → Authentication → Users → Add user
+   → Email: admin@prospere.com.br
+   → Password: (crie uma senha)
+   → Execute este SQL no SQL Editor:
+
+   INSERT INTO public.users (id, email, name, role)
+   SELECT id, email, 'Admin', 'admin'
+   FROM auth.users
+   WHERE email = 'admin@prospere.com.br'
+   ON CONFLICT (id) DO NOTHING;
+
+6️⃣  REINICIAR SERVIDOR
+   → No terminal: Ctrl+C (parar)
+   → npm run dev (iniciar)
+   → Acesse: http://localhost:3000
+
+═══════════════════════════════════════════════════════════════
+✅ PRONTO! Sistema configurado!
+═══════════════════════════════════════════════════════════════
+
+📖 Para guia completo: CONFIGURAR-SUPABASE.md
+⚡ Para quick start: QUICK-START-SUPABASE.md

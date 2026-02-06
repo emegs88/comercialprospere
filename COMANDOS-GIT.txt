@@ -1,0 +1,53 @@
+═══════════════════════════════════════════════════════════════
+  🚀 COMANDOS GIT - PROSPERE OS
+═══════════════════════════════════════════════════════════════
+
+✅ VOCÊ JÁ TEM CONTA NO GITHUB!
+   Agora vamos conectar o projeto.
+
+📋 COMANDOS RÁPIDOS:
+───────────────────────────────────────────────────────────────
+
+OPÇÃO 1: Usar Script Automático (Recomendado)
+───────────────────────────────────────────────────────────────
+./setup-git.sh
+
+OPÇÃO 2: Comandos Manuais
+───────────────────────────────────────────────────────────────
+
+1. Inicializar Git:
+   git init
+
+2. Configurar (se necessário):
+   git config user.name "Seu Nome"
+   git config user.email "seu-email@exemplo.com"
+
+3. Adicionar arquivos:
+   git add .
+
+4. Fazer commit:
+   git commit -m "Initial commit: PROSPERE OS"
+
+5. Criar repositório no GitHub:
+   → Acesse: https://github.com/new
+   → Nome: prospere-os
+   → Crie o repositório
+
+6. Conectar ao GitHub:
+   git remote add origin https://github.com/SEU-USUARIO/prospere-os.git
+   
+   (Substitua SEU-USUARIO pelo seu username do GitHub)
+
+7. Enviar código:
+   git branch -M main
+   git push -u origin main
+
+═══════════════════════════════════════════════════════════════
+📖 Guia completo: GIT-SETUP.md
+═══════════════════════════════════════════════════════════════
+
+🔒 IMPORTANTE:
+   O arquivo .env.local NÃO será enviado (está no .gitignore)
+   Suas chaves secretas estão protegidas!
+
+═══════════════════════════════════════════════════════════════

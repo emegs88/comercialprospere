@@ -1,0 +1,48 @@
+═══════════════════════════════════════════════════════════════
+  ⚡ INÍCIO RÁPIDO - CONFIGURAR SUPABASE
+═══════════════════════════════════════════════════════════════
+
+✅ ARQUIVO .env.local JÁ FOI CRIADO!
+   → Localização: /Users/prospere/Desktop/COMERCIALPROSPERE/.env.local
+
+📋 AGORA FAÇA ISSO (5 minutos):
+───────────────────────────────────────────────────────────────
+
+1️⃣  CRIE PROJETO
+   https://supabase.com → New Project
+   Nome: prospere-os
+   Região: South America
+   Aguarde 2-3 minutos
+
+2️⃣  EXECUTE SQL
+   Supabase → SQL Editor → New query
+   Abra: lib/supabase/schema.sql
+   Copie TUDO → Cole → Run
+
+3️⃣  COPIE CHAVES
+   Settings → API
+   Copie: Project URL, anon key, service_role key
+
+4️⃣  EDITE .env.local
+   Abra o arquivo .env.local
+   Substitua os valores pelas suas chaves
+
+5️⃣  CRIE USUÁRIO
+   Authentication → Users → Add user
+   Email: admin@prospere.com.br
+   Execute SQL:
+   
+   INSERT INTO public.users (id, email, name, role)
+   SELECT id, email, 'Admin', 'admin'
+   FROM auth.users
+   WHERE email = 'admin@prospere.com.br'
+   ON CONFLICT (id) DO NOTHING;
+
+6️⃣  REINICIE
+   Terminal: Ctrl+C
+   npm run dev
+   Acesse: http://localhost:3000
+
+═══════════════════════════════════════════════════════════════
+📖 Guia completo: SETUP-COMPLETO.md
+═══════════════════════════════════════════════════════════════

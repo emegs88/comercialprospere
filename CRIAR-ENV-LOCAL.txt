@@ -1,0 +1,32 @@
+═══════════════════════════════════════════════════════════════
+  📝 CRIAR ARQUIVO .env.local
+═══════════════════════════════════════════════════════════════
+
+OPÇÃO 1: Copiar o exemplo
+───────────────────────────────────────────────────────────────
+1. Abra o arquivo: env.local.example
+2. Copie TODO o conteúdo
+3. Crie um novo arquivo chamado: .env.local
+4. Cole o conteúdo
+5. Substitua pelos valores reais do Supabase
+
+OPÇÃO 2: Criar manualmente
+───────────────────────────────────────────────────────────────
+1. Na raiz do projeto, crie um arquivo chamado: .env.local
+2. Cole este conteúdo:
+
+NEXT_PUBLIC_SUPABASE_URL=https://seu-projeto.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=sua-chave-anon-aqui
+SUPABASE_SERVICE_ROLE_KEY=sua-chave-service-role-aqui
+OPENAI_API_KEY=sk-sua-chave-openai-aqui
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+
+3. Substitua pelos valores reais do Supabase
+
+OPÇÃO 3: Via Terminal (Mac/Linux)
+───────────────────────────────────────────────────────────────
+cp env.local.example .env.local
+
+Depois edite o arquivo .env.local com suas chaves.
+
+═══════════════════════════════════════════════════════════════
